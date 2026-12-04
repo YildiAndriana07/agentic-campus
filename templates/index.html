@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SentimenAI | Campus Services</title>
+    <!-- Menggunakan font modern dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Efek Background Glow -->
+    <div class="glow-bg top-left"></div>
+    <div class="glow-bg bottom-right"></div>
+
+    <div class="container">
+        <header>
+            <h1>Analisis Sentimen <br><span class="gradient-text">Layanan Kampus</span></h1>
+            <p class="subtitle">Deteksi emosi dan kepuasan mahasiswa secara instan dengan kecerdasan buatan.</p>
+        </header>
+
+        <main>
+            <div class="glass-card">
+                <label for="input-text">Masukan Komentar Anda</label>
+                <div class="textarea-wrapper">
+                    <textarea id="input-text" rows="4" 
+                        placeholder="Contoh: Sistem pengisian KRS di portal akademik sering down..."></textarea>
+                </div>
+                
+                <div class="button-group">
+                    <button id="btn-analyze" class="btn-primary">
+                        <span>Analisis Sentimen</span>
+                    </button>
+                    <button id="btn-tokenize" class="btn-secondary">Lihat Tokenisasi</button>
+                    <button id="btn-clear" class="btn-clear">Bersihkan</button>
+                </div>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Menganalisis pola...</p>
+            </div>
+
+            <div id="result" class="glass-card result-card hidden">
+                <h2>Hasil Analisis</h2>
+                <div class="result-content">
+                    <div class="sentiment-badge" id="sentiment-badge">-</div>
+                    <div class="confidence">
+                        <span>Skor Keyakinan</span>
+                        <strong id="confidence-score">-</strong>
+                    </div>
+                    <div class="confidence-bar-container">
+                        <div class="confidence-bar" id="confidence-bar"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="token-result" class="glass-card hidden">
+                <h2>Tokenisasi WordPiece</h2>
+                <div id="token-list" class="token-container"></div>
+            </div>
+
+            <div id="error-box" class="glass-card error-card hidden">
+                <p id="error-message"></p>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

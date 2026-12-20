@@ -1,4 +1,4 @@
-# Aplikasi Analisis Sentimen IndoBERT
+# Analisis Sentimen Layanan Kampus
 
 Aplikasi web untuk melakukan analisis sentimen pada teks berbahasa Indonesia 
 menggunakan model **IndoBERT**. 

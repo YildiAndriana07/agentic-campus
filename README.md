@@ -7,7 +7,7 @@ Aplikasi ini dibangun menggunakan Python dan Flask untuk mengklasifikasikan teks
 - **Positif**
 - **Netral**
 - **Negatif**
-Aplikasi ini menggunakan model IndoBERT Sentiment Classification yang diperoleh dari platform Hugging Face dengan nama mdhugol/indonesia-bert-sentiment-classification.
+Aplikasi ini menggunakan model IndoBERT Sentiment Classification yang diperoleh dari platform Hugging Face dengan nama **mdhugol/indonesia-bert-sentiment-classification.**
 
 Aplikasi ini bertujuan membantu pengguna mengetahui kecenderungan sentimen dari suatu teks dengan memanfaatkan teknologi Natural Language Processing (NLP).
 
